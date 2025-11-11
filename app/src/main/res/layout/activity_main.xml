@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <Button
+        android:id="@+id/btnStartWork"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lancer la tâche unique" />
+
+    <Button
+        android:id="@+id/btnStartPeriodicWork"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lancer la tâche périodique"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
